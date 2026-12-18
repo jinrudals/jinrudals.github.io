@@ -40,7 +40,28 @@ export interface SeriesFields {
 }
 
 // reading order inside a series: part order first, then `order`
-export const SECTION_ORDER = ['concepts', 'practice', 'basics', 'core', 'pipeline', 'release', 'ops', 'case', 'nlb', 'appendix'];
+export const SECTION_ORDER = [
+  'concepts',
+  'practice',
+  'basics',
+  'core',
+  'pipeline',
+  'release',
+  'ops',
+  'case',
+  'nlb',
+  'appendix',
+  'resources',
+  'fundamentals',
+  'basic-operations',
+  'merge',
+  'advanced-operations',
+  'collaboration',
+  'workflows',
+  'repository-management',
+  'misc',
+  'deep-dive'
+];
 
 const sectionRank = (s?: string) => {
   const i = SECTION_ORDER.indexOf(s ?? '');

@@ -16,7 +16,7 @@
   <p class="lead">{t(lang, 'home.lead')}</p>
   <div class="cta">
     <a class="btn primary" href={localePath(lang, '/writing')}>{t(lang, 'home.cta.writing')}</a>
-    <a class="btn" href={localePath(lang, '/career')}>{t(lang, 'home.cta.career')}</a>
+    <a class="btn" href={localePath(lang, '/resume')}>{t(lang, 'nav.resume')}</a>
     <a class="btn" href={localePath(lang, '/about')}>{t(lang, 'home.cta.about')}</a>
   </div>
 </section>

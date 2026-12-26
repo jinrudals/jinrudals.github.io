@@ -11,5 +11,5 @@
   <p>{t(lang, 'about.p1')}</p>
   <p>{t(lang, 'about.p2')}</p>
   <p>{t(lang, 'about.p3')}</p>
-  <p class="muted"><a href={localePath(lang, '/career')}>{t(lang, 'about.more')}</a></p>
+  <p class="muted"><a href={localePath(lang, '/resume/experience')}>{t(lang, 'about.more')}</a></p>
 </div>

@@ -20,7 +20,7 @@ export const career: Career[] = [
       en: ['Platform SW Team (vehicle embedded SW platform)']
     },
     start: '2026-08',
-    summary: { ko: '글로벌 클라우드 네이티브 DevOps 환경 구축', en: 'Building a global cloud-native DevOps environment' },
+    summary: { ko: 'AWS와 Terraform 기반 글로벌 클라우드 네이티브 DevOps 환경 구축', en: 'Building a global cloud-native DevOps environment with AWS and Terraform' },
     highlights: {
       ko: ['차량 임베디드 소프트웨어 개발을 위한 AWS 인프라를 Terraform으로 구성'],
       en: ['Provisioning AWS infrastructure with Terraform for embedded automotive software development']
@@ -33,8 +33,8 @@ export const career: Career[] = [
     start: '2026-05',
     end: '2026-08',
     summary: {
-      ko: 'Kubernetes 클러스터에 공유 스토리지 도입',
-      en: 'Set up shared storage for Kubernetes'
+      ko: 'Helm으로 Kubernetes에 Rook-Ceph를 배포하고 CephFS 공유 스토리지 구성',
+      en: 'Deployed Rook-Ceph with Helm and configured CephFS shared storage on Kubernetes'
     },
     highlights: {
       ko: ['Helm으로 Rook-Ceph를 배포하고 CephFS 공유 파일 시스템 구성'],

@@ -6,6 +6,7 @@
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
 }
+html { scrollbar-gutter: stable; }
 [data-theme='dark'] {
   --bg: #0e1013; --surface: #16191e; --ink: #ecedf0; --muted: #9aa0aa; --line: #262a31; --accent: #8b93ff; --accent-soft: #1b1e3a; --header-bg: #1e232b; --header-line: #3a404a; --header-shadow: 0 2px 16px rgba(0,0,0,.6); }
 * { box-sizing: border-box; }
@@ -26,7 +27,7 @@ h2 { font-size: 1.25rem; margin-top: 2.5rem; letter-spacing: -0.01em; }
 }
 .site-header nav a { padding: .55rem 1.1rem; border-radius: 999px; text-decoration: none; color: var(--muted); font-size: 1.05rem; }
 .site-header nav a:hover { color: var(--ink); background: var(--accent-soft); }
-.site-header nav a[aria-current] { color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+.site-header nav a[aria-current] { color: var(--accent); background: var(--accent-soft); }
 .brand { font-size: 1.2rem; font-weight: 800; color: var(--ink); text-decoration: none; letter-spacing: -0.02em; }
 .page { padding-block: 1.5rem 3rem; min-height: 70vh; }
 .site-footer { padding-block: 2rem; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }

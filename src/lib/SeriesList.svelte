@@ -16,11 +16,17 @@
 </script>
 
 {#each groups as g (g.series)}
-  <section class="series-group">
-    <h2>{t(lang, `series.${g.series}`)}</h2>
+  {@const countKey = g.items.length === 1 ? 'series.count.one' : 'series.count.other'}
+  {@const singlePart = g.items.every((e) => e.part === g.items[0]?.part) ? g.items[0]?.part : undefined}
+  <details class="series-group">
+    <summary>
+      <span class="series-title" role="heading" aria-level="2">{t(lang, `series.${g.series}`)}</span>
+      {#if singlePart}<span class="series-part">{t(lang, `section.${singlePart}`)}</span>{/if}
+      <span class="series-count muted">{t(lang, countKey).replace('{n}', String(g.items.length))}</span>
+    </summary>
     {#each bySection(g.items) as s (s.part)}
       {#if s.part}<h3>{t(lang, `section.${s.part}`)}</h3>{/if}
       <EntryList entries={s.items} {lang} row />
     {/each}
-  </section>
+  </details>
 {/each}

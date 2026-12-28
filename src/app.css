@@ -92,8 +92,14 @@ h2 { font-size: 1.25rem; margin-top: 2.5rem; letter-spacing: -0.01em; }
 .chips button.active { background: var(--accent); color: var(--bg, #fff); }
 .kind { margin-left: .5rem; font-size: .75rem; font-weight: normal; color: var(--accent); }
 
-.series-group { margin-top: 2rem; }
-.series-group h2 { margin: 0 0 .25rem; }
+.series-group { margin-top: .75rem; border-bottom: 1px solid var(--line); }
+.series-group summary { padding: .75rem 0; cursor: pointer; }
+.series-group summary::marker { color: var(--accent); }
+.series-group summary:hover { color: var(--accent); }
+.series-group summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.series-title { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.01em; }
+.series-part { margin-left: .45rem; color: var(--accent); font-size: .85rem; font-weight: 600; }
+.series-count { margin-left: .65rem; font-size: .9rem; font-weight: 400; }
 .series-group h3 { margin: 1rem 0 0; font-size: .95rem; color: var(--accent); }
 .series-badge { color: var(--accent); font-size: .9rem; font-weight: 600; margin: 0; }
 .series-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; }

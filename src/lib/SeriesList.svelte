@@ -25,8 +25,18 @@
       <span class="series-count muted">{t(lang, countKey).replace('{n}', String(g.items.length))}</span>
     </summary>
     {#each bySection(g.items) as s (s.part)}
-      {#if s.part}<h3>{t(lang, `section.${s.part}`)}</h3>{/if}
-      <EntryList entries={s.items} {lang} row />
+      {#if s.part}
+        {@const sectionCountKey = s.items.length === 1 ? 'series.count.one' : 'series.count.other'}
+        <details class="series-section">
+          <summary>
+            <span class="section-title" role="heading" aria-level="3">{t(lang, `section.${s.part}`)}</span>
+            <span class="series-count muted">{t(lang, sectionCountKey).replace('{n}', String(s.items.length))}</span>
+          </summary>
+          <EntryList entries={s.items} {lang} row />
+        </details>
+      {:else}
+        <EntryList entries={s.items} {lang} row />
+      {/if}
     {/each}
   </details>
 {/each}
